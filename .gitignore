@@ -28,3 +28,6 @@ model/
 *.pth
 *.safetensorsgit *.ipynb
 *.ipynb
+*.zip
+*.pdf
+*.docx
